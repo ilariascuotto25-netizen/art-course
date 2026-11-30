@@ -218,6 +218,9 @@ footer::before { content: ""; position: absolute; top: 0; left: 0; right: 0; hei
   .collage { max-width: 520px; width: 100%; margin: 0 auto; }
   .features-grid { grid-template-columns: 1fr 1fr; }
   .card:nth-child(2) { margin-top: 0; }
+  /* stacked / two-up layouts: keep cards straight so edges line up */
+  .card:nth-child(n) { transform: none; }
+  .card:nth-child(n):hover { transform: translateY(-8px); }
   .wall { max-width: 520px; }
   .signup .photo { max-width: 380px; }
   .foot-grid { grid-template-columns: 1fr 1fr; }
@@ -276,8 +279,6 @@ footer::before { content: ""; position: absolute; top: 0; left: 0; right: 0; hei
   .section-head h2 { font-size: clamp(2rem, 9vw, 2.5rem); }
   .section-head p { font-size: 1rem; }
   .features-grid { grid-template-columns: 1fr; gap: 2rem; }
-  .card:nth-child(odd) { transform: rotate(-.6deg); }
-  .card:nth-child(even) { transform: rotate(.5deg); }
 
   /* Student work: stacked, alternating tilt */
   .stories .wrap { gap: 3.5rem; }
