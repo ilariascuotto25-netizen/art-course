@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mix colour with confidence · Open Studio</title>
+<meta name="description" content="Weeks 4–7 of Open Studio: value, temperature and a limited palette across watercolour, gouache and acrylic." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Caveat:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body style="--accent: #c8401f; --accent-text: #c8401f">
+
+<!-- SVG filters: watercolour bloom + deckled paper edge -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="bloom" x="-30%" y="-30%" width="160%" height="160%">
+    <feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="3" seed="7" result="t"/>
+    <feDisplacementMap in="SourceGraphic" in2="t" scale="22" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="deckle" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="2" seed="3" result="t"/>
+    <feDisplacementMap in="SourceGraphic" in2="t" scale="7"/>
+  </filter>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="logo">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><g style="filter:url(#bloom)"><circle cx="15" cy="16" r="10" fill="#c8401f" opacity=".85"/><circle cx="25" cy="18" r="9" fill="#d9a441" opacity=".8"/><circle cx="19" cy="26" r="9" fill="#3352b0" opacity=".7"/></g></svg>
+      Open Studio
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="index.html#course">The course</a></li>
+        <li><a href="index.html#stories">Student stories</a></li>
+        <li><a href="index.html#join">Join</a></li>
+      </ul>
+    </nav>
+    <a href="index.html#join" class="btn btn-primary nav-cta">Save a seat</a>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero" aria-labelledby="page-title">
+    <span class="wash" style="width:520px;height:440px;top:-80px;right:-120px;background:radial-gradient(circle,rgba(217,164,65,.5),transparent 70%)"></span>
+    <div class="wrap">
+      <div>
+        <a href="index.html#course" class="back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12.5c-5-.6-10-.3-15 0M10.5 6.5c-2 2.3-3.8 4-5.5 6 1.8 1.8 3.6 3.6 5.3 5.6"/></svg> Back to the course</a>
+        <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c-5 0-9 3.8-8.8 8.9.2 4.8 4 8.7 8.6 8.7 1.2 0 1.8-.8 1.7-1.7 0-.6-.4-1-.6-1.4-.4-.6 0-1.6 1-1.6h2.2c3 0 5-2.2 5-5 .1-4.4-4-7.9-9.1-7.9z"/><circle cx="7.6" cy="11" r="1.1" fill="currentColor"/><circle cx="10.2" cy="7" r="1.1" fill="currentColor"/><circle cx="14.6" cy="7.3" r="1.1" fill="currentColor"/></svg></div>
+        <span class="eyebrow">weeks 4–7</span>
+        <h1 id="page-title">Mix colour with <em>confidence.</em></h1>
+        <p class="lead">A limited palette and a handful of rules about value and temperature. Four weeks of mixing, layering and glazing until colour stops feeling like guesswork.</p>
+        <div class="cta-row">
+          <a href="index.html#join" class="btn btn-primary">Save a seat <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5c5-.6 10-.3 15 0M13.5 6.5c2 2.3 3.8 4 5.5 6-1.8 1.8-3.6 3.6-5.3 5.6"/></svg></a>
+          <a href="#weeks" class="btn btn-secondary">See the weekly plan</a>
+        </div>
+        <div class="meta">
+          <div><strong>4 weeks</strong>8 studio sessions</div>
+          <div><strong>3</strong>media explored</div>
+          <div><strong>1</strong>colour journal</div>
+        </div>
+      </div>
+      <div class="page-photo">
+        <figure class="photo main"><span class="tape" aria-hidden="true"></span><img src="images/palette.jpg" alt="A terracotta dish full of thick, mixed oil paint" /></figure>
+        <figure class="photo small"><span class="tape" aria-hidden="true"></span><img src="images/watercolour.jpg" alt="Hands painting a watercolour study beside a palette" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="weeks" aria-labelledby="weeks-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="hand">week by week</span>
+        <h2 id="weeks-title">What you'll <em>do</em> in class.</h2>
+        <p>Every session opens with a short demo, then guided practice and open studio time with your teacher close by.</p>
+      </div>
+      <div class="weeks">
+        <article class="week reveal">
+          <span class="num">week 4</span>
+          <h3>Value first</h3>
+          <p>Greyscale studies that teach you light and shadow before you add a single hue.</p>
+        </article>
+        <article class="week reveal">
+          <span class="num">week 5</span>
+          <h3>The limited palette</h3>
+          <p>Three primaries plus white. Mix every colour you need and learn why fewer tubes make paintings sing.</p>
+        </article>
+        <article class="week reveal">
+          <span class="num">week 6</span>
+          <h3>Watercolour &amp; gouache</h3>
+          <p>Washes, wet-in-wet, lifting and layering, with transparent and opaque paint side by side.</p>
+        </article>
+        <article class="week reveal">
+          <span class="num">week 7</span>
+          <h3>Acrylic &amp; texture</h3>
+          <p>Palette knives, impasto and glazing. Bold, confident marks on canvas board.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Materials and outcomes">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="hand" style="font-size:1.5rem;color:var(--vermilion)">in your kit</span>
+        <h2>Materials</h2>
+        <ul class="materials">
+          <li>A six-colour watercolour pan set</li>
+          <li>Gouache primaries plus white</li>
+          <li>Acrylics, three brushes and a palette knife</li>
+          <li>Cold-press watercolour paper and canvas boards</li>
+        </ul>
+        <span class="note-hand">everything's included in your course fee ✶</span>
+      </div>
+      <div class="make reveal">
+        <span class="hand" style="font-size:1.5rem;color:var(--vermilion)">by the end</span>
+        <h2>What you'll <em>make</em></h2>
+        <p>A colour journal packed with swatches and mixes, plus three small studies, one in each medium, that show how far your eye for colour has come.</p>
+        <div class="make-photos">
+          <figure class="photo "><span class="tape" aria-hidden="true"></span><img src="images/watercolour.jpg" alt="Watercolour study with palette" loading="lazy" /></figure>
+          <figure class="photo "><span class="tape" aria-hidden="true"></span><img src="images/brushes.jpg" alt="Paint-caked brushes" loading="lazy" /></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" aria-labelledby="cta-title">
+    <span class="wash" aria-hidden="true"></span>
+    <div class="wrap reveal">
+      <span class="hand" style="font-size:1.6rem;color:var(--vermilion);display:inline-block;transform:rotate(-2deg)">spring cohort opens soon</span>
+      <h2 id="cta-title">Ready to pick up a <em>brush?</em></h2>
+      <p>Join the list for early enrolment and a free sketching warm-up pack. Only eight seats per class.</p>
+      <div class="cta-row">
+        <a href="index.html#join" class="btn btn-primary">Save a seat <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5c5-.6 10-.3 15 0M13.5 6.5c2 2.3 3.8 4 5.5 6-1.8 1.8-3.6 3.6-5.3 5.6"/></svg></a>
+        <a href="index.html#course" class="btn btn-secondary">See all three skills</a>
+      </div>
+    </div>
+  </section>
+
+  <nav class="wrap skill-nav" aria-label="Other skills">
+    <a href="learn-to-see.html" class="prev"><small>← weeks 1–3</small><strong>Learn to see</strong></a>
+    <a href="finish-pieces.html" class="next"><small>weeks 8–10 →</small><strong>Finish real pieces</strong></a>
+  </nav>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="index.html" class="logo">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><g style="filter:url(#bloom)"><circle cx="15" cy="16" r="10" fill="#c8401f" opacity=".85"/><circle cx="25" cy="18" r="9" fill="#d9a441" opacity=".8"/><circle cx="19" cy="26" r="9" fill="#3352b0" opacity=".7"/></g></svg>
+          Open Studio
+        </a>
+        <p>A small art school for big-hearted beginners. Drawing and painting, taught with patience.</p>
+      </div>
+      <div>
+        <h4>the course</h4>
+        <ul>
+          <li><a href="index.html#course">Curriculum</a></li>
+          <li><a href="index.html#course">Materials list</a></li>
+          <li><a href="index.html#join">Dates &amp; pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>the studio</h4>
+        <ul>
+          <li><a href="index.html#stories">Student stories</a></li>
+          <li><a href="#">Our teachers</a></li>
+          <li><a href="#">Gift a course</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>say hello</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">hello@openstudio.art</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Open Studio · Photos from <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></span>
+      <span class="hand">keep making marks ✎</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el, i) => {
+    el.style.transitionDelay = (i % 3) * 110 + 'ms';
+    io.observe(el);
+  });
+</script>
+</body>
+</html>

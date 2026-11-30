@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Finish real pieces · Open Studio</title>
+<meta name="description" content="Weeks 8–10 of Open Studio: plan, paint and frame three finished works for our open studio night." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Caveat:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body style="--accent: #3352b0; --accent-text: #3352b0">
+
+<!-- SVG filters: watercolour bloom + deckled paper edge -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="bloom" x="-30%" y="-30%" width="160%" height="160%">
+    <feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="3" seed="7" result="t"/>
+    <feDisplacementMap in="SourceGraphic" in2="t" scale="22" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="deckle" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="2" seed="3" result="t"/>
+    <feDisplacementMap in="SourceGraphic" in2="t" scale="7"/>
+  </filter>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="logo">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><g style="filter:url(#bloom)"><circle cx="15" cy="16" r="10" fill="#c8401f" opacity=".85"/><circle cx="25" cy="18" r="9" fill="#d9a441" opacity=".8"/><circle cx="19" cy="26" r="9" fill="#3352b0" opacity=".7"/></g></svg>
+      Open Studio
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="index.html#course">The course</a></li>
+        <li><a href="index.html#stories">Student stories</a></li>
+        <li><a href="index.html#join">Join</a></li>
+      </ul>
+    </nav>
+    <a href="index.html#join" class="btn btn-primary nav-cta">Save a seat</a>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero" aria-labelledby="page-title">
+    <span class="wash" style="width:520px;height:440px;top:-80px;right:-120px;background:radial-gradient(circle,rgba(217,164,65,.5),transparent 70%)"></span>
+    <div class="wrap">
+      <div>
+        <a href="index.html#course" class="back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12.5c-5-.6-10-.3-15 0M10.5 6.5c-2 2.3-3.8 4-5.5 6 1.8 1.8 3.6 3.6 5.3 5.6"/></svg> Back to the course</a>
+        <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.3 3.4c5.2-.3 10.3-.2 15.4.1.2 4.1.3 8.2.1 12.4-5.1.3-10.2.2-15.4 0-.3-4.2-.3-8.3-.1-12.5z"/><path d="M8.2 20.8c1.2-1.6 2.5-3.2 3.8-4.8 1.3 1.6 2.6 3.2 3.8 4.8"/><path d="M7 12.4c1-1.1 2-2.1 3.1-3.1.9.8 1.7 1.6 2.5 2.4 1-.9 1.8-1.7 2.6-2.5.6.6 1.3 1.3 1.9 2"/></svg></div>
+        <span class="eyebrow">weeks 8–10</span>
+        <h1 id="page-title">Finish real pieces, <em>then show them.</em></h1>
+        <p class="lead">Bring everything together. Plan a piece from thumbnail to final painting, get one-to-one feedback every week, and hang three framed works at our open studio night.</p>
+        <div class="cta-row">
+          <a href="index.html#join" class="btn btn-primary">Save a seat <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5c5-.6 10-.3 15 0M13.5 6.5c2 2.3 3.8 4 5.5 6-1.8 1.8-3.6 3.6-5.3 5.6"/></svg></a>
+          <a href="#weeks" class="btn btn-secondary">See the weekly plan</a>
+        </div>
+        <div class="meta">
+          <div><strong>3 weeks</strong>6 studio sessions</div>
+          <div><strong>1:1</strong>weekly feedback</div>
+          <div><strong>3</strong>framed works</div>
+        </div>
+      </div>
+      <div class="page-photo">
+        <figure class="photo main"><span class="tape" aria-hidden="true"></span><img src="images/finished.jpg" alt="A finished watercolour painting of two birds on a branch" /></figure>
+        <figure class="photo small"><span class="tape" aria-hidden="true"></span><img src="images/work-3.jpg" alt="Expressive blue painting with a stroke of orange" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="weeks" aria-labelledby="weeks-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="hand">week by week</span>
+        <h2 id="weeks-title">What you'll <em>do</em> in class.</h2>
+        <p>Every session opens with a short demo, then guided practice and open studio time with your teacher close by.</p>
+      </div>
+      <div class="weeks">
+        <article class="week reveal">
+          <span class="num">week 8</span>
+          <h3>Plan &amp; compose</h3>
+          <p>Thumbnails, reference gathering and composition. Choose the subject that feels like yours.</p>
+        </article>
+        <article class="week reveal">
+          <span class="num">week 9</span>
+          <h3>Paint with feedback</h3>
+          <p>Long studio sessions with one-to-one critique. Learn when to push a painting and when to stop.</p>
+        </article>
+        <article class="week reveal">
+          <span class="num">week 10</span>
+          <h3>Frame &amp; show</h3>
+          <p>Final touches, framing and an evening exhibition for friends and family.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Materials and outcomes">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="hand" style="font-size:1.5rem;color:var(--vermilion)">in your kit</span>
+        <h2>Materials</h2>
+        <ul class="materials">
+          <li>Your kit from weeks 1–7</li>
+          <li>Canvas boards in two sizes</li>
+          <li>Three frames (included in the course)</li>
+          <li>Varnish and hanging hardware</li>
+        </ul>
+        <span class="note-hand">everything's included in your course fee ✶</span>
+      </div>
+      <div class="make reveal">
+        <span class="hand" style="font-size:1.5rem;color:var(--vermilion)">by the end</span>
+        <h2>What you'll <em>make</em></h2>
+        <p>Three framed pieces of your own, exhibited at the open studio night, and the confidence to keep making long after the course ends.</p>
+        <div class="make-photos">
+          <figure class="photo "><span class="tape" aria-hidden="true"></span><img src="images/work-1.jpg" alt="Abstract acrylic by a past student" loading="lazy" /></figure>
+          <figure class="photo "><span class="tape" aria-hidden="true"></span><img src="images/finished.jpg" alt="Finished watercolour of birds" loading="lazy" /></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" aria-labelledby="cta-title">
+    <span class="wash" aria-hidden="true"></span>
+    <div class="wrap reveal">
+      <span class="hand" style="font-size:1.6rem;color:var(--vermilion);display:inline-block;transform:rotate(-2deg)">spring cohort opens soon</span>
+      <h2 id="cta-title">Ready to pick up a <em>brush?</em></h2>
+      <p>Join the list for early enrolment and a free sketching warm-up pack. Only eight seats per class.</p>
+      <div class="cta-row">
+        <a href="index.html#join" class="btn btn-primary">Save a seat <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5c5-.6 10-.3 15 0M13.5 6.5c2 2.3 3.8 4 5.5 6-1.8 1.8-3.6 3.6-5.3 5.6"/></svg></a>
+        <a href="index.html#course" class="btn btn-secondary">See all three skills</a>
+      </div>
+    </div>
+  </section>
+
+  <nav class="wrap skill-nav" aria-label="Other skills">
+    <a href="mix-colour.html" class="prev"><small>← weeks 4–7</small><strong>Mix colour with confidence</strong></a>
+    <a href="learn-to-see.html" class="next"><small>weeks 1–3 →</small><strong>Learn to see</strong></a>
+  </nav>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="index.html" class="logo">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><g style="filter:url(#bloom)"><circle cx="15" cy="16" r="10" fill="#c8401f" opacity=".85"/><circle cx="25" cy="18" r="9" fill="#d9a441" opacity=".8"/><circle cx="19" cy="26" r="9" fill="#3352b0" opacity=".7"/></g></svg>
+          Open Studio
+        </a>
+        <p>A small art school for big-hearted beginners. Drawing and painting, taught with patience.</p>
+      </div>
+      <div>
+        <h4>the course</h4>
+        <ul>
+          <li><a href="index.html#course">Curriculum</a></li>
+          <li><a href="index.html#course">Materials list</a></li>
+          <li><a href="index.html#join">Dates &amp; pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>the studio</h4>
+        <ul>
+          <li><a href="index.html#stories">Student stories</a></li>
+          <li><a href="#">Our teachers</a></li>
+          <li><a href="#">Gift a course</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>say hello</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">hello@openstudio.art</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Open Studio · Photos from <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></span>
+      <span class="hand">keep making marks ✎</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el, i) => {
+    el.style.transitionDelay = (i % 3) * 110 + 'ms';
+    io.observe(el);
+  });
+</script>
+</body>
+</html>
