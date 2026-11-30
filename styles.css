@@ -117,7 +117,11 @@ section { padding: 6.5rem 0; position: relative; }
 .card:nth-child(1) { transform: rotate(-1.2deg); }
 .card:nth-child(2) { transform: rotate(.8deg); margin-top: 1.6rem; }
 .card:nth-child(3) { transform: rotate(-.6deg); }
-.card:nth-child(n):hover { transform: rotate(0) translateY(-6px); }
+.card:nth-child(n):hover { transform: rotate(0) translateY(-8px); }
+/* .reveal sets its own transition; keep the hover lift animated too */
+.card.reveal { transition: opacity .9s ease, translate .9s ease, transform .4s ease; }
+.card::before { transition: box-shadow .4s ease; }
+.card:hover::before { box-shadow: 0 30px 40px -20px rgba(42,36,32,.45); }
 .card-img { aspect-ratio: 4 / 3; overflow: hidden; margin-bottom: 1.4rem; }
 .card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s ease; }
 .card:hover .card-img img { transform: scale(1.05); }
@@ -272,8 +276,8 @@ footer::before { content: ""; position: absolute; top: 0; left: 0; right: 0; hei
   .section-head h2 { font-size: clamp(2rem, 9vw, 2.5rem); }
   .section-head p { font-size: 1rem; }
   .features-grid { grid-template-columns: 1fr; gap: 2rem; }
-  .card:nth-child(n) { transform: rotate(0); }
   .card:nth-child(odd) { transform: rotate(-.6deg); }
+  .card:nth-child(even) { transform: rotate(.5deg); }
 
   /* Student work: stacked, alternating tilt */
   .stories .wrap { gap: 3.5rem; }
