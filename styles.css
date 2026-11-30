@@ -62,16 +62,7 @@ h1 em, h2 em { font-style: italic; }
 .btn svg.arrow { width: 18px; height: 18px; transition: transform .25s; }
 .btn:hover svg.arrow { transform: translateX(3px); }
 .nav-cta { padding: .8rem 1.3rem; font-size: .92rem; }
-/* Secondary button: hand-drawn ink outline */
-.btn-secondary { color: var(--ink); padding: 1rem 1.5rem; }
-.btn-secondary::before {
-  content: ""; position: absolute; inset: 0; z-index: -1;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 56' preserveAspectRatio='none'%3E%3Cpath d='M14 6 C 60 3, 140 4, 186 7 C 196 8, 198 18, 197 28 C 196 40, 197 50, 184 51 C 130 54, 70 52, 16 50 C 5 49, 3 38, 4 27 C 5 16, 3 7, 14 6 Z' fill='none' stroke='%232a2420' stroke-width='1.8' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M22 9.5 C 80 6.5, 150 7.5, 191 11' fill='none' stroke='%232a2420' stroke-width='1.2' opacity='.45' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
-  transition: transform .3s ease;
-}
-.btn-secondary:hover { color: var(--vermilion); }
-.btn-secondary:hover::before { transform: rotate(-1deg) scale(1.03); }
-.card-link { margin-top: 1.3rem; padding: .8rem 1.2rem; font-size: .93rem; }
+.card-link { margin-top: 1.1rem; padding: .6rem .2rem; font-size: .95rem; }
 .btn:focus-visible, input:focus-visible { outline: 2px dashed var(--cobalt); outline-offset: 5px; }
 
 /* ---------- Taped photographs ---------- */
@@ -249,7 +240,7 @@ footer::before { content: ""; position: absolute; top: 0; left: 0; right: 0; hei
   .cta-row .btn { justify-content: center; }
   .cta-row .btn-primary { padding: 1.15rem 1rem; font-size: 1.02rem; }
   .btn-primary::before { inset: -4px -4px; }
-  .cta-row .btn-secondary { padding: 1.05rem 1rem; }
+  .cta-row .btn-link { align-self: center; padding: .9rem .5rem; }
 
   /* Stats: one tidy row of three */
   .meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin-top: 2.2rem; font-size: .78rem; line-height: 1.35; text-align: center; }
@@ -321,6 +312,7 @@ footer::before { content: ""; position: absolute; top: 0; left: 0; right: 0; hei
 .lead { font-size: clamp(1.05rem, 1.5vw, 1.2rem); color: var(--ink-soft); max-width: 42ch; margin-bottom: 2.2rem; }
 .page-photo { position: relative; justify-self: center; width: 100%; max-width: 440px; }
 .page-photo .photo.main { aspect-ratio: 4 / 5; transform: rotate(2deg); }
+.page-photo .photo.main img { object-position: 72% 50%; }
 .page-photo .photo.main .tape { top: -12px; left: 40%; transform: rotate(-4deg); }
 .page-photo .photo.small { position: absolute; width: 44%; aspect-ratio: 1; left: -14%; bottom: -8%; transform: rotate(-6deg); z-index: 3; }
 .page-photo .photo.small .tape { top: -10px; left: 18%; transform: rotate(-20deg); width: 70px; }
