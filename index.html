@@ -72,6 +72,7 @@
   .btn-link:hover span { background: linear-gradient(transparent 30%, rgba(217,164,65,.55) 30%, rgba(217,164,65,.55) 92%, transparent 92%); }
   .btn svg.arrow { width: 18px; height: 18px; transition: transform .25s; }
   .btn:hover svg.arrow { transform: translateX(3px); }
+  .nav-cta { padding: .8rem 1.3rem; font-size: .92rem; }
   .btn:focus-visible, input:focus-visible { outline: 2px dashed var(--cobalt); outline-offset: 5px; }
 
   /* ---------- Taped photographs ---------- */
@@ -228,16 +229,84 @@
     .foot-grid { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 640px) {
+    .wrap { width: min(100% - 2.5rem, var(--max)); }
+
+    /* Header: sticky, compact, with a real button */
+    .nav { position: sticky; top: 0; z-index: 50; padding: .7rem 0; background: rgba(245,238,226,.92); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); box-shadow: 0 1px 0 rgba(42,36,32,.08); }
     .nav-links { display: none; }
-    .hero { padding: 1rem 0 5rem; }
-    section { padding: 4.5rem 0; }
+    .logo { font-size: 1.15rem; gap: .45rem; }
+    .logo svg { width: 26px; height: 26px; }
+    .nav-cta { padding: .7rem 1rem; font-size: .86rem; }
+
+    /* Hero */
+    .hero { padding: 1.4rem 0 4rem; }
+    .hero .wrap { gap: 2.6rem; }
+    .eyebrow { font-size: 1.3rem; margin-bottom: .4rem; }
+    .hero h1 { font-size: clamp(2.5rem, 11.5vw, 3.2rem); margin-bottom: 1.1rem; }
+    .subtitle { font-size: 1rem; margin-bottom: 1.8rem; }
+
+    /* CTAs: full-width brushstroke, secondary link centred close beneath */
+    .cta-row { flex-direction: column; align-items: stretch; gap: .5rem; }
+    .cta-row .btn { justify-content: center; }
+    .cta-row .btn-primary { padding: 1.15rem 1rem; font-size: 1.02rem; }
+    .btn-primary::before { inset: -4px -4px; }
+    .cta-row .btn-link { align-self: center; padding: .9rem .5rem; }
+
+    /* Stats: one tidy row of three */
+    .meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin-top: 2.2rem; font-size: .78rem; line-height: 1.35; }
+    .meta strong { font-size: 1.45rem; margin-bottom: .15rem; }
+
+    /* Hero photos: three separate taped prints, placed right after the headline */
+    .hero .wrap { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+    .hero .wrap > div:first-child { display: contents; }
+    .eyebrow { order: 1; align-self: flex-start; }
+    .hero h1 { order: 2; }
+    .collage { order: 3; }
+    .subtitle { order: 4; }
+    .cta-row { order: 5; }
+    .meta { order: 6; }
+    .collage { aspect-ratio: auto; max-width: none; margin: .4rem 0 2.2rem; display: grid; grid-template-columns: 1fr 1.3fr 1fr; gap: .8rem; align-items: center; }
+    .collage .photo { position: relative; inset: auto; width: auto; padding: 5px 5px 6px; }
+    .collage .p-brush { aspect-ratio: 1; transform: rotate(-4deg); }
+    .collage .p-main { aspect-ratio: 3 / 4; transform: rotate(2deg); }
+    .collage .p-water { aspect-ratio: 1; transform: rotate(-3deg); }
+    .collage .photo .tape { width: 44px; height: 16px; top: -8px; left: 50%; right: auto; margin-left: -22px; }
+    .collage .p-brush .tape { transform: rotate(-8deg); }
+    .collage .p-main .tape { transform: rotate(4deg); }
+    .collage .p-water .tape { transform: rotate(-5deg); }
+    .collage .note { display: none; }
+
+    /* Sections */
+    section { padding: 4rem 0; }
+    .section-head { margin-bottom: 2.4rem; }
+    .section-head h2 { font-size: clamp(2rem, 9vw, 2.5rem); }
+    .section-head p { font-size: 1rem; }
     .features-grid { grid-template-columns: 1fr; gap: 2rem; }
-    .collage .note { font-size: 1.3rem; }
-    .collage .note svg { display: none; }
-    .stories .wrap { gap: 4rem; }
+    .card:nth-child(n) { transform: rotate(0); }
+    .card:nth-child(odd) { transform: rotate(-.6deg); }
+
+    /* Student work: stacked, alternating tilt */
+    .stories .wrap { gap: 3.5rem; }
+    .wall { grid-template-columns: 1fr; gap: 2.4rem; max-width: 340px; margin-inline: auto; width: 100%; }
+    .wall figure:nth-child(n) { margin-top: 0; }
+    .wall figure:nth-child(odd) { transform: rotate(-2deg) translateX(-4px); }
+    .wall figure:nth-child(even) { transform: rotate(2deg) translateX(4px); }
+    .wall figure:nth-child(n) img { aspect-ratio: 4 / 3; }
+    .wall-label { text-align: center; margin-top: 0; }
+
+    /* Signup */
+    .signup { gap: 2.2rem; }
     .signup .photo { max-width: 300px; margin-inline: auto; }
-    .foot-grid { grid-template-columns: 1fr 1fr; }
-    .foot-grid > div:first-child { grid-column: 1 / -1; }
+    .signup-copy { padding: 1rem 0; }
+    .field { flex-direction: column; align-items: stretch; gap: 1.1rem; }
+    .field input { flex: none; width: 100%; font-size: 1rem; }
+    .field .btn { justify-content: center; }
+
+    /* Footer */
+    .foot-grid { grid-template-columns: 1fr; gap: 1.8rem; margin-bottom: 2.4rem; }
+    .foot-grid ul { gap: .2rem; }
+    .foot-grid ul a { display: inline-block; padding: .3rem 0; }
+    .foot-bottom { flex-direction: column; align-items: flex-start; gap: .6rem; }
   }
 </style>
 </head>
@@ -268,7 +337,7 @@
         <li><a href="#join">Join</a></li>
       </ul>
     </nav>
-    <a href="#join" class="btn btn-link"><span>Save a seat</span></a>
+    <a href="#join" class="btn btn-primary nav-cta">Save a seat</a>
   </div>
 </header>
 
