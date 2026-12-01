@@ -211,12 +211,15 @@
         <span class="hand" style="font-size:1.6rem;color:var(--vermilion);display:inline-block;transform:rotate(-2deg)">spring cohort opens soon</span>
         <h2 id="join-title">Get first pick of a <em>seat.</em></h2>
         <p>Join the list for early enrolment, a free printable sketching warm-up pack, and a monthly prompt to keep your hand moving.</p>
-        <form id="signup" novalidate>
+        <!-- Submits to the "Join the list" Google Form; responses go to its linked Google Sheet -->
+        <form id="signup" action="https://docs.google.com/forms/d/e/1FAIpQLSdyv0azedcCNKRCP7ncY7xf_o79EC2kKAeCRnKk2dag-Sbvrw/formResponse" method="POST" novalidate>
           <label for="email">your email ↓</label>
           <div class="field">
-            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="form-msg" />
+            <input id="email" name="entry.2029245373" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="form-msg" />
             <button class="btn btn-primary" type="submit">Join the list</button>
           </div>
+          <!-- spam trap: hidden from people, bots fill it in -->
+          <div class="hp" aria-hidden="true"><label>Leave this empty <input id="hp-website" type="text" tabindex="-1" autocomplete="off" /></label></div>
           <p class="msg" id="form-msg" role="status" aria-live="polite"></p>
           <p class="fine">One or two emails a month. Unsubscribe anytime.</p>
         </form>
@@ -268,24 +271,44 @@
 
 <script src="reveal.js"></script>
 <script>
-  // Email signup (front-end only; connect to your email provider here)
+  // Email signup: sends the address to the "Join the list" Google Form in the background.
+  // Google doesn't let other sites read its reply (no-cors), so success = the request went out.
   const form = document.getElementById('signup');
   const input = document.getElementById('email');
+  const trap = document.getElementById('hp-website');
+  const button = form.querySelector('button[type="submit"]');
   const msg = document.getElementById('form-msg');
-  form.addEventListener('submit', (e) => {
+  const say = (text, kind) => { msg.textContent = text; msg.className = 'msg ' + kind; };
+
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const value = input.value.trim();
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value)) {
-      msg.textContent = 'Please enter a valid email address.';
-      msg.className = 'msg error';
+      say('Please enter a valid email address.', 'error');
       input.setAttribute('aria-invalid', 'true');
       input.focus();
       return;
     }
     input.removeAttribute('aria-invalid');
-    msg.textContent = "You're on the list! Check your inbox for the warm-up pack.";
-    msg.className = 'msg ok';
-    form.reset();
+    const done = () => { say("You're on the list! Check your inbox for the warm-up pack.", 'ok'); form.reset(); };
+    if (trap.value) { done(); return; } // a bot filled the hidden field: pretend it worked, send nothing
+
+    button.disabled = true;
+    const label = button.textContent;
+    button.textContent = 'Joining…';
+    try {
+      await fetch(form.action, {
+        method: 'POST',
+        mode: 'no-cors',
+        body: new URLSearchParams({ [input.name]: value }),
+      });
+      done();
+    } catch {
+      say("Hmm, that didn't send. Check your connection and try again.", 'error');
+    } finally {
+      button.disabled = false;
+      button.textContent = label;
+    }
   });
 </script>
 </body>

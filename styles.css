@@ -205,6 +205,8 @@ label { font-family: "Caveat", cursive; font-size: 1.45rem; line-height: 1; }
 .field input:focus { outline: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 6' preserveAspectRatio='none'%3E%3Cpath d='M1 3 Q 75 1 150 3.5 T 299 2.5' fill='none' stroke='%233352b0' stroke-width='3'/%3E%3C/svg%3E"); }
 .field input[aria-invalid="true"] { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 6' preserveAspectRatio='none'%3E%3Cpath d='M1 3 Q 75 1 150 3.5 T 299 2.5' fill='none' stroke='%23a5341a' stroke-width='3'/%3E%3C/svg%3E"); }
 .fine { font-size: .84rem; color: #4f463d; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.field .btn:disabled { cursor: progress; opacity: .8; }
 .msg { font-weight: 600; min-height: 1.5em; font-size: .95rem; }
 .msg.error { color: #8f2a10; }
 .msg.ok { color: var(--ink); font-family: "Caveat", cursive; font-size: 1.5rem; font-weight: 600; }
