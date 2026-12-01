@@ -7,7 +7,9 @@
 <meta name="description" content="Learn to draw and paint in a friendly 10-week art course for beginners. Small classes of 8, all materials included, from first sketch to finished painting." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Caveat:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Caveat:wght@500;600&family=Inter:wght@400;500;600&display=swap" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Caveat:wght@500;600&family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'" />
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Caveat:wght@500;600&family=Inter:wght@400;500;600&display=swap" /></noscript>
   <script>document.documentElement.classList.add('js')</script>
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -75,9 +77,9 @@
       </div>
 
       <div class="collage">
-        <figure class="photo p-brush reveal"><span class="tape" aria-hidden="true"></span><img src="images/brushes.jpg" alt="Well-loved paintbrushes caked in colourful paint" width="600" height="600" /></figure>
-        <figure class="photo p-main reveal"><span class="tape" aria-hidden="true"></span><img src="images/artist.jpg" alt="A smiling student sketching in a sunlit studio" width="900" height="1100" /></figure>
-        <figure class="photo p-water reveal"><span class="tape" aria-hidden="true"></span><img src="images/watercolour.jpg" alt="Hands painting a watercolour study beside a palette" width="700" height="700" /></figure>
+        <figure class="photo p-brush reveal"><span class="tape" aria-hidden="true"></span><img src="images/brushes-600.webp" srcset="images/brushes-400.webp 400w, images/brushes-600.webp 600w" sizes="(max-width: 640px) 27vw, (max-width: 980px) 143px, 148px" alt="Well-loved paintbrushes caked in colourful paint" width="600" height="600" decoding="async" /></figure>
+        <figure class="photo p-main reveal"><span class="tape" aria-hidden="true"></span><img src="images/artist-800.webp" srcset="images/artist-400.webp 400w, images/artist-800.webp 800w, images/artist-900.webp 900w" sizes="(max-width: 640px) 34vw, (max-width: 980px) 340px, 350px" alt="A smiling student sketching in a sunlit studio" width="900" height="1100" fetchpriority="high" /></figure>
+        <figure class="photo p-water reveal"><span class="tape" aria-hidden="true"></span><img src="images/watercolour-700.webp" srcset="images/watercolour-400.webp 400w, images/watercolour-700.webp 700w" sizes="(max-width: 640px) 26vw, (max-width: 980px) 237px, 244px" alt="Hands painting a watercolour study beside a palette" width="700" height="700" decoding="async" /></figure>
         <p class="note hand" aria-hidden="true">
           <svg viewBox="0 0 70 50" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M62 46 C 50 30, 30 18, 12 12"/><path d="M12 12 l 10 -4 M12 12 l 6 9"/></svg>
           week 3 already!
@@ -97,7 +99,7 @@
       </div>
       <div class="features-grid">
         <article class="card reveal">
-          <div class="card-img"><img src="images/drawing.jpg" alt="A hand sketching in an open notebook" width="800" height="600" loading="lazy" /></div>
+          <div class="card-img"><img src="images/drawing-800.webp" srcset="images/drawing-400.webp 400w, images/drawing-800.webp 800w" sizes="(max-width: 640px) 87vw, (max-width: 980px) 381px, 345px" alt="A hand sketching in an open notebook" width="800" height="600" loading="lazy" decoding="async" /></div>
           <div class="card-body">
             <div class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.2 19.6c.3-1.6.7-3 1.3-4.4 3.6-3.8 7-7.4 10.8-11 .9-.8 2.2-.7 3 .2.8.8.8 2 0 2.9-3.5 3.8-7.2 7.3-11 10.9-1.3.6-2.7 1-4.1 1.4z"/><path d="M14.3 6.3c1.2.9 2.3 2 3.3 3.3"/></svg>
@@ -108,7 +110,7 @@
           </div>
         </article>
         <article class="card reveal">
-          <div class="card-img"><img src="images/palette.jpg" alt="A terracotta dish full of thick, mixed oil paint" width="800" height="600" loading="lazy" /></div>
+          <div class="card-img"><img src="images/palette-800.webp" srcset="images/palette-400.webp 400w, images/palette-800.webp 800w" sizes="(max-width: 640px) 87vw, (max-width: 980px) 381px, 343px" alt="A terracotta dish full of thick, mixed oil paint" width="800" height="600" loading="lazy" decoding="async" /></div>
           <div class="card-body">
             <div class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c-5 0-9 3.8-8.8 8.9.2 4.8 4 8.7 8.6 8.7 1.2 0 1.8-.8 1.7-1.7 0-.6-.4-1-.6-1.4-.4-.6 0-1.6 1-1.6h2.2c3 0 5-2.2 5-5 .1-4.4-4-7.9-9.1-7.9z"/><circle cx="7.6" cy="11" r="1.1" fill="currentColor"/><circle cx="10.2" cy="7" r="1.1" fill="currentColor"/><circle cx="14.6" cy="7.3" r="1.1" fill="currentColor"/></svg>
@@ -119,7 +121,7 @@
           </div>
         </article>
         <article class="card reveal">
-          <div class="card-img"><img src="images/finished.jpg" alt="A finished watercolour painting of two birds on a branch" width="800" height="600" loading="lazy" /></div>
+          <div class="card-img"><img src="images/finished-800.webp" srcset="images/finished-400.webp 400w, images/finished-800.webp 800w" sizes="(max-width: 640px) 87vw, (max-width: 980px) 381px, 342px" alt="A finished watercolour painting of two birds on a branch" width="800" height="600" loading="lazy" decoding="async" /></div>
           <div class="card-body">
             <div class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.3 3.4c5.2-.3 10.3-.2 15.4.1.2 4.1.3 8.2.1 12.4-5.1.3-10.2.2-15.4 0-.3-4.2-.3-8.3-.1-12.5z"/><path d="M8.2 20.8c1.2-1.6 2.5-3.2 3.8-4.8 1.3 1.6 2.6 3.2 3.8 4.8"/><path d="M7 12.4c1-1.1 2-2.1 3.1-3.1.9.8 1.7 1.6 2.5 2.4 1-.9 1.8-1.7 2.6-2.5.6.6 1.3 1.3 1.9 2"/></svg>
@@ -168,10 +170,10 @@
       </div>
 
       <div class="wall" aria-label="Work made by past students">
-        <figure class="photo reveal"><span class="tape" aria-hidden="true"></span><img src="images/work-1.jpg" alt="Thick abstract acrylic painting in pink, turquoise and orange" width="600" height="750" loading="lazy" /><figcaption>Lena, wk 9</figcaption></figure>
-        <figure class="photo reveal"><span class="tape" aria-hidden="true"></span><img src="images/work-2.jpg" alt="Abstract painting in yellow, red and teal" width="600" height="600" loading="lazy" /><figcaption>Tom, wk 7</figcaption></figure>
-        <figure class="photo reveal"><span class="tape" aria-hidden="true"></span><img src="images/work-3.jpg" alt="Expressive blue painting with a stroke of orange" width="600" height="750" loading="lazy" /><figcaption>Priya, wk 10</figcaption></figure>
-        <figure class="photo reveal"><span class="tape" aria-hidden="true"></span><img src="images/work-4.jpg" alt="Layered abstract in teal, plum and cream" width="600" height="600" loading="lazy" /><figcaption>Sam, wk 8</figcaption></figure>
+        <figure class="photo reveal"><span class="tape" aria-hidden="true"></span><img src="images/work-1-600.webp" srcset="images/work-1-400.webp 400w, images/work-1-600.webp 600w" sizes="(max-width: 640px) 63vw, (max-width: 980px) 246px, 264px" alt="Thick abstract acrylic painting in pink, turquoise and orange" width="600" height="750" loading="lazy" decoding="async" /><figcaption>Lena, wk 9</figcaption></figure>
+        <figure class="photo reveal"><span class="tape" aria-hidden="true"></span><img src="images/work-2-600.webp" srcset="images/work-2-400.webp 400w, images/work-2-600.webp 600w" sizes="(max-width: 640px) 63vw, (max-width: 980px) 241px, 259px" alt="Abstract painting in yellow, red and teal" width="600" height="600" loading="lazy" decoding="async" /><figcaption>Tom, wk 7</figcaption></figure>
+        <figure class="photo reveal"><span class="tape" aria-hidden="true"></span><img src="images/work-3-600.webp" srcset="images/work-3-400.webp 400w, images/work-3-600.webp 600w" sizes="(max-width: 640px) 63vw, (max-width: 980px) 237px, 255px" alt="Expressive blue painting with a stroke of orange" width="600" height="750" loading="lazy" decoding="async" /><figcaption>Priya, wk 10</figcaption></figure>
+        <figure class="photo reveal"><span class="tape" aria-hidden="true"></span><img src="images/work-4-600.webp" srcset="images/work-4-400.webp 400w, images/work-4-600.webp 600w" sizes="(max-width: 640px) 63vw, (max-width: 980px) 241px, 259px" alt="Layered abstract in teal, plum and cream" width="600" height="600" loading="lazy" decoding="async" /><figcaption>Sam, wk 8</figcaption></figure>
         <p class="wall-label hand reveal">↑ made by beginners, honestly</p>
       </div>
     </div>
@@ -180,7 +182,7 @@
   <!-- SIGNUP -->
   <section id="join" aria-labelledby="join-title">
     <div class="wrap signup">
-      <figure class="photo reveal"><span class="tape" aria-hidden="true"></span><span class="tape t2" aria-hidden="true"></span><img src="images/table.jpg" alt="Paint-splattered brushes laid out on a studio table" width="900" height="900" loading="lazy" /></figure>
+      <figure class="photo reveal"><span class="tape" aria-hidden="true"></span><span class="tape t2" aria-hidden="true"></span><img src="images/table-800.webp" srcset="images/table-400.webp 400w, images/table-800.webp 800w, images/table-900.webp 900w" sizes="(max-width: 640px) 87vw, (max-width: 980px) 375px, 506px" alt="Paint-splattered brushes laid out on a studio table" width="900" height="900" loading="lazy" decoding="async" /></figure>
       <div class="signup-copy reveal">
         <span class="wash" aria-hidden="true"></span>
         <span class="hand" style="font-size:1.6rem;color:var(--vermilion);display:inline-block;transform:rotate(-2deg)">spring cohort opens soon</span>

@@ -2,7 +2,8 @@
 // viewport; the ones that arrive together are staggered. Uses the Web Animations
 // API so it never fights an element's own CSS transitions (hover lifts, tilts).
 (() => {
-  const els = [...document.querySelectorAll('.reveal')];
+  // the hero animates with CSS (see styles.css) so it shows from the very first paint
+  const els = [...document.querySelectorAll('.reveal')].filter((el) => !el.closest('.hero, .page-hero'));
   const show = (el) => el.classList.add('in');
   if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
     els.forEach(show);
