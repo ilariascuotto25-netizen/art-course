@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "italic-serif-display",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-01T12:25:14.768Z",
+        "reason": "Agent: deliberate editorial art-school style; italic Fraunces accent word in red is the site's signature, kept through many rounds the user approved ('style is nice', 'Looks good')"
+      }
+    ]
+  }
+}
