@@ -29,6 +29,8 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; line-hei
 h1 em, h2 em { font-style: italic; }
 
 /* ---------- Watercolour washes (decorative) ---------- */
+/* washes deliberately bleed past the edges; clip sideways so they never widen the page on phones */
+main > section { overflow-x: clip; }
 .wash { position: absolute; pointer-events: none; z-index: -1; filter: url(#bloom) blur(6px); opacity: .55; border-radius: 50%; }
 
 /* ---------- Nav ---------- */
